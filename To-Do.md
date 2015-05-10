@@ -1,8 +1,6 @@
 Welcome to the Survey-Primate wiki!
 
 AJAX
-
-Survey creation - 
  - user results - brendan
  - survey creation - ace
  - log in/out - dora
